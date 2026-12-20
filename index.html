@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05091a">
+  <meta name="description" content="Explore apps, games and projects created by Nitesh Kurmi, independent app developer.">
+  <title>Nitesh Kurmi | App Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-logo">NK</span>
+      <span class="brand-info">
+        <strong data-name>Nitesh Kurmi</strong>
+        <small>App Developer</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#apps">Apps</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#updates">Updates</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-socials" id="headerSocials"></div>
+    <a class="support-btn" href="#contact">💜 Support</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">✨ Independent App Developer</div>
+        <h1>Building Apps that<br>Make Life <span>Better</span></h1>
+        <p>
+          Explore my applications, discover upcoming projects,
+          and join me on this journey of innovation.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#apps">🚀 Explore My Apps <span>→</span></a>
+          <a class="secondary-btn" href="#about">▶ Watch Intro</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-icon android-icon">♟</div>
+        <div class="floating-icon flutter-icon">⚡</div>
+        <div class="floating-icon star-icon">✦</div>
+        <div class="laptop">
+          <div class="laptop-screen">
+            <span>&lt;/&gt;</span>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="dream-text">Dream · Develop · Deliver</div>
+      </div>
+    </section>
+
+    <section class="apps-section section-wrap" id="apps">
+      <div class="section-heading">
+        <div>
+          <h2><span class="heading-icon">▦</span> My Applications</h2>
+          <p>Useful apps for productivity, fun and learning.</p>
+        </div>
+        <a class="outline-btn" href="#apps">View All Apps →</a>
+      </div>
+      <div class="apps-grid" id="appsGrid"></div>
+    </section>
+
+    <section class="dashboard-grid section-wrap">
+      <article class="panel about-panel" id="about">
+        <div class="panel-title">👤 About Me</div>
+        <div class="about-content">
+          <div>
+            <p id="aboutText"></p>
+            <a href="#contact" class="text-link">Know More →</a>
+          </div>
+          <div class="avatar">NK</div>
+        </div>
+      </article>
+
+      <article class="panel upcoming-panel" id="upcoming">
+        <div class="panel-title">
+          🚀 Upcoming Projects
+          <span class="coming-badge">Coming Soon</span>
+        </div>
+        <ul id="upcomingList" class="upcoming-list"></ul>
+        <div class="rocket-decoration">🚀</div>
+      </article>
+
+      <article class="panel updates-panel" id="updates">
+        <div class="panel-title">
+          📢 Latest Updates
+          <a href="#updates" class="text-link">View All →</a>
+        </div>
+        <div id="updatesList"></div>
+      </article>
+
+      <article class="panel contact-panel" id="contact">
+        <div class="panel-title">✉️ Get in Touch</div>
+        <p>Have a question, suggestion or feedback? I'd love to hear from you!</p>
+        <a class="primary-btn contact-button" id="emailButton" href="mailto:hello@example.com">Contact Me →</a>
+        <div class="contact-socials" id="contactSocials"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="brand-logo">NK</span>
+      <div>
+        <strong data-name>Nitesh Kurmi</strong>
+        <small>Building a smarter, more helpful digital world.</small>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#apps">Apps</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#updates">Updates</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-legal">
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <span>•</span>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+      <small>© <span id="year"></span> <span data-name>Nitesh Kurmi</span>. All rights reserved.</small>
+    </div>
+    <span class="footer-heart">💗</span>
+  </footer>
+
+  <script src="site_data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
