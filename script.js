@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const data = window.SITE_DATA;
+  const data = SITE_DATA;
 
   if (!data) {
     console.error("SITE_DATA was not loaded.");
