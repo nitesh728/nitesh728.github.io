@@ -81,16 +81,7 @@ const SITE_DATA = {
     {
       date: "Dec 19, 2026",
       title: "Event Countdown v1.0 Released!",
-      description: "Now with beautiful UI and more options. 🎉
-      now I am kgjnf. ti text does it actualleowrkjng onri not so le
-nif k g
-f jf fnuk fdvnjkfnbgfkdcdvkjesrvf
-the.  fucj i xsm. gyoejng. sonwris tdnnos 
-nbffvfkgg f
-f djjvnbf jkvrff
-fv dvui hr cku fcuknv
-f ihdf
-"
+      description: "Now with beautiful UI and more options. 🎉"
 
     },
     {
